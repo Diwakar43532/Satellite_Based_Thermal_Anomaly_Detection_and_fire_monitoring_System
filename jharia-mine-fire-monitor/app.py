@@ -42,7 +42,11 @@ if uploaded_file is not None:
     colliery_gdf = parse_uploaded_boundary(uploaded_file.getvalue(), uploaded_file.name)
     name_col = [c for c in colliery_gdf.columns if c != "geometry"][0]
 else:
-    colliery_gdf = gpd.read_file("data/boundaries/bccl_collieries_sample.geojson")
+    from pathlib import Path
+
+    BASE_DIR = Path(__file__).resolve().parent
+    geojson_path = BASE_DIR / "data" / "boundaries" / "bccl_collieries_sample.geojson"
+    colliery_gdf = gpd.read_file(geojson_path)
     name_col = "Colliery"
 
 if backend == "Live Open STAC (Planetary Computer)":
