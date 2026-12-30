@@ -3,7 +3,7 @@
 An interactive geospatial web dashboard built for **Bharat Coking Coal Limited (BCCL), Dhanbad** to monitor surface and subsurface coal seam fires across the **Jharia Coalfield** using multi-spectral **Landsat 8/9** winter satellite imagery.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
+![Streamlit](https://satellitebasedthermalanomalydetectionandfiremonitoringsystem-y.streamlit.app/)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-Spatial%20Analytics-139C5A)
 ![Folium](https://img.shields.io/badge/Folium-Esri%20Satellite%20Maps-77B829)
 ![Plotly](https://img.shields.io/badge/Plotly-Trend%20Charts-3F4F75?logo=plotly&logoColor=white)
