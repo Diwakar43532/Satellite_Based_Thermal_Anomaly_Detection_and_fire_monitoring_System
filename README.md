@@ -2,11 +2,10 @@
 
 An interactive geospatial web dashboard built for **Bharat Coking Coal Limited (BCCL), Dhanbad** to monitor surface and subsurface coal seam fires across the **Jharia Coalfield** using multi-spectral **Landsat 8/9** winter satellite imagery.
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
-![GeoPandas](https://img.shields.io/badge/GeoPandas-Spatial%20Analytics-139C5A)
-![Folium](https://img.shields.io/badge/Folium-Esri%20Satellite%20Maps-77B829)
-![Plotly](https://img.shields.io/badge/Plotly-Trend%20Charts-3F4F75?logo=plotly&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live%20Dashboard-Streamlit%20Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://satellitebasedthermalanomalydetectionandfiremonitoringsystem-y.streamlit.app/)
+[![GitHub Repo](https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diwakar43532/Satellite_Based_Thermal_Anomaly_Detection_and_fire_monitoring_System)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://docs.python.org/)
+[![Landsat](https://img.shields.io/badge/Satellite-Landsat%208%2F9%20L2-0B3D91?style=for-the-badge)](https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products)
 
 ---
 
