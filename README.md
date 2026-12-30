@@ -8,6 +8,12 @@ An interactive geospatial web dashboard built for **Bharat Coking Coal Limited (
 [![Landsat](https://img.shields.io/badge/Satellite-Landsat%208%2F9%20L2-0B3D91?style=for-the-badge)](https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products)
 
 ---
+An interactive geospatial web dashboard for detecting, classifying, and monitoring coal mine fires across the **Jharia Coalfield** (for **Bharat Coking Coal Limited — BCCL**) using **Landsat 8/9 Collection 2 Level-2** thermal infrared imagery.
+
+- **Live Web App:** [https://satellitebasedthermalanomalydetectionandfiremonitoringsystem-y.streamlit.app/](https://satellitebasedthermalanomalydetectionandfiremonitoringsystem-y.streamlit.app/)
+- **GitHub Repository:** [https://github.com/Diwakar43532/Satellite_Based_Thermal_Anomaly_Detection_and_fire_monitoring_System.git](https://github.com/Diwakar43532/Satellite_Based_Thermal_Anomaly_Detection_and_fire_monitoring_System.git)
+
+---
 
 ## Key Features
 
