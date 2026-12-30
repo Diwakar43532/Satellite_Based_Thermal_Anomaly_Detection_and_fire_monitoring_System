@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"Colliery": "Kusunda", "BCCL_Area": "Kusunda Area (VI)", "Type": "Opencast"},
+      "geometry": {"type": "Polygon", "coordinates": [[[86.370, 23.768], [86.400, 23.768], [86.400, 23.790], [86.370, 23.790], [86.370, 23.768]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"Colliery": "Ena", "BCCL_Area": "Kusunda Area (VI)", "Type": "Opencast"},
+      "geometry": {"type": "Polygon", "coordinates": [[[86.378, 23.748], [86.405, 23.748], [86.405, 23.768], [86.378, 23.768], [86.378, 23.748]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"Colliery": "Lodna", "BCCL_Area": "Lodna Area (X)", "Type": "Opencast/UG"},
+      "geometry": {"type": "Polygon", "coordinates": [[[86.402, 23.720], [86.430, 23.720], [86.430, 23.742], [86.402, 23.742], [86.402, 23.720]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"Colliery": "Bastacolla", "BCCL_Area": "Bastacolla Area (IX)", "Type": "Opencast"},
+      "geometry": {"type": "Polygon", "coordinates": [[[86.412, 23.740], [86.440, 23.740], [86.440, 23.760], [86.412, 23.760], [86.412, 23.740]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"Colliery": "Block-II", "BCCL_Area": "Block-II Area", "Type": "Opencast"},
+      "geometry": {"type": "Polygon", "coordinates": [[[86.200, 23.775], [86.235, 23.775], [86.235, 23.800], [86.200, 23.800], [86.200, 23.775]]]}
+    }
+  ]
+}
